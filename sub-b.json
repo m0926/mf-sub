@@ -1,0 +1,20 @@
+{
+  "desc": "富江精选·三源（备线 gh-proxy）｜QQ/酷我/酷狗",
+  "plugins": [
+    {
+      "name": "QQ音乐",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/m0926/mf-sub/main/pl/qq.js",
+      "version": "1.9.29"
+    },
+    {
+      "name": "酷我音乐",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/m0926/mf-sub/main/pl/kuwo.js",
+      "version": "1.9.24"
+    },
+    {
+      "name": "酷狗音乐",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/m0926/mf-sub/main/pl/kugou.js",
+      "version": "1.9.27"
+    }
+  ]
+}
