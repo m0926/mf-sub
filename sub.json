@@ -1,0 +1,25 @@
+{
+  "desc": "富江精选·四大源｜QQ/酷我/酷狗/网易云，全部实测出声音",
+  "plugins": [
+    {
+      "name": "QQ音乐",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/m0926/mf-sub/main/pl/qq.js",
+      "version": "1.9.29"
+    },
+    {
+      "name": "酷我音乐",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/m0926/mf-sub/main/pl/kuwo.js",
+      "version": "1.9.24"
+    },
+    {
+      "name": "酷狗音乐",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/m0926/mf-sub/main/pl/kugou.js",
+      "version": "1.9.27"
+    },
+    {
+      "name": "网易云音乐（直连版）",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/m0926/mf-sub/main/pl/netease.js",
+      "version": "1.0.0"
+    }
+  ]
+}
